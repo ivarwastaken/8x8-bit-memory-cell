@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+--
+-- Title      : List of design files displayed in Active-HDL Design Browser
+-- Active-HDL : 15.0.261.9132
+-- Workspace  : Ic_prosjekt
+-- Design     : enbits minnecelle
+-- Author     : ivar
+-- Company    : NTNU
+-- Date       : 2024-10-25 02:20:53
+--
+-------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------------------------------------------
+File                  | Comp. | File Status | Design Folder | File Path
+                      | Order |             |               |
+---------------------------------------------------------------------------------------------------------------------------------
+enbits_minnecelle.v   |     1 | Compiled    |               | c:\Aldec\My_designs\Ic_prosjekt\enbits minnecelle\src\enbits_minnecelle.v
+testbench.v           |     2 | Compiled    |               | c:\Aldec\My_designs\Ic_prosjekt\enbits minnecelle\src\testbench.v
+simulationbitcell.awc |       | Modified    |               | c:\Users\ivar\Pictures\simulationbitcell.awc
+---------------------------------------------------------------------------------------------------------------------------------
+

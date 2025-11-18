@@ -1,0 +1,9 @@
+i<>.\src\enbits minnecelle.v
+i<>.\src\testbench.v
+i<>.\src\8-bit work memory cell.v
+i<>.\src\Dekoder.v
+i<>.\src\FSM.v
+i<>.\src\D-latch.v
+i<>.\src\8x8 bitcell.v
+i<>.\src\or4.v
+i<>.\src\Output.v

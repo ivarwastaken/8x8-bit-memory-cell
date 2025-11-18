@@ -1,0 +1,31 @@
+Active-HDL 15.0.261.9132 2024-11-17 16:17:13
+
+Elaboration top modules:
+Verilog Module                testbench
+
+
+---------------------------------------------------------------------------------------------------------
+Verilog Module              | Library           | Info | Compiler Version          | Compilation Options
+---------------------------------------------------------------------------------------------------------
+testbench                   | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+\8x8_bitcell\\ \            | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+FSM                         | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+Dekoder                     | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+\8-bit_work_memory_cell\\ \ | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+Outputmod                   | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+\D-latch\\ \                | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+\enbits_minnecelle\\ \      | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+or4                         | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+---------------------------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------------------------
+Library                     | Comment
+---------------------------------------------------------------------------------------------------------
+enbits_minnecelle           | None
+---------------------------------------------------------------------------------------------------------
+
+
+Simulation Options: asim -O5 +access +r +m+testbench testbench
+
+
+The performance of simulation is reduced. Version Student Edition

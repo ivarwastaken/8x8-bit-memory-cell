@@ -1,0 +1,149 @@
+<html>
+<head>
+<title>Output.v</title>
+<style>
+body   { color: #000000; background-color: #FFFFFF }
+pre    { font-family: DejaVu Sans Mono, monospace; font-size: 10pt; }
+#t_com { color: #008000; font-style: italic; }
+#t_kwd { color: #0000FF; }
+#t_cns { color: #848484; }
+#t_idt { }
+#t_msb { }
+#t_dir { color: #6B6D9C; }
+#t_sdt { font-weight: bold; }
+#t_sdv { }
+#t_sdf { }
+#t_sys { color: #6B6D9C; }
+</style>
+<meta name="Author" content="ivar@holsvik.com, NTNU">
+<meta name="Generator" content="Active-HDL, Version 15.0.261.9132, %COPYRIGHT%">
+</head>
+<body>
+<br/>Active-HDL Student Edition<br/>
+<pre>
+<a name='line1'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line2'></a><span id=t_com>//</span>
+<a name='line3'></a><span id=t_com>// Title       : Output</span>
+<a name='line4'></a><span id=t_com>// Design      : enbits minnecelle</span>
+<a name='line5'></a><span id=t_com>// Author      : ivar@holsvik.com</span>
+<a name='line6'></a><span id=t_com>// Company     : NTNU</span>
+<a name='line7'></a><span id=t_com>//</span>
+<a name='line8'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line9'></a><span id=t_com>//</span>
+<a name='line10'></a><span id=t_com>// File        : c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/Output.v</span>
+<a name='line11'></a><span id=t_com>// Generated   : Sat Nov 16 23:35:36 2024</span>
+<a name='line12'></a><span id=t_com>// From        : Interface description file</span>
+<a name='line13'></a><span id=t_com>// By          : ItfToHdl ver. 1.0</span>
+<a name='line14'></a><span id=t_com>//</span>
+<a name='line15'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line16'></a><span id=t_com>//</span>
+<a name='line17'></a><span id=t_com>// Description : </span>
+<a name='line18'></a><span id=t_com>//</span>
+<a name='line19'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line20'></a>
+<a name='line21'></a><span id=t_msb>`timescale</span> <span id=t_cns>1</span><span id=t_idt>ps</span> / <span id=t_cns>1</span><span id=t_idt>ps</span>
+<a name='line22'></a>
+<a name='line23'></a><span id=t_com>//{{ Section below this comment is automatically maintained</span>
+<a name='line24'></a><span id=t_com>//    and may be overwritten</span>
+<a name='line25'></a><span id=t_com>//{module {Output}}</span>
+<a name='line26'></a>
+<a name='line27'></a><span id=t_kwd>module</span> <span id=t_idt>Outputmod</span> ( <span id=t_idt>Inn0</span> ,<span id=t_idt>Inn1</span> ,<span id=t_idt>Inn2</span> ,<span id=t_idt>Inn3</span> ,<span id=t_idt>Inn4</span> ,<span id=t_idt>Inn5</span> ,<span id=t_idt>Inn6</span> ,<span id=t_idt>Inn7</span> ,<span id=t_idt>Output</span> );
+<a name='line28'></a>    
+<a name='line29'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn0</span>;
+<a name='line30'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn0</span>;
+<a name='line31'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn1</span>;
+<a name='line32'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn1</span>;
+<a name='line33'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn2</span>;
+<a name='line34'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn2</span>;
+<a name='line35'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn3</span>;
+<a name='line36'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn3</span>;
+<a name='line37'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn4</span>;
+<a name='line38'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn4</span>;
+<a name='line39'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn5</span>;
+<a name='line40'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn5</span>;
+<a name='line41'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn6</span>;
+<a name='line42'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn6</span>;
+<a name='line43'></a><span id=t_kwd>input</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn7</span>;
+<a name='line44'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Inn7</span>;
+<a name='line45'></a>
+<a name='line46'></a><span id=t_kwd>output</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Output</span>;
+<a name='line47'></a><span id=t_kwd>wire</span> [<span id=t_cns>0:7</span>] <span id=t_idt>Output</span>;      
+<a name='line48'></a>
+<a name='line49'></a><span id=t_kwd>wire</span> <span id=t_idt>out01</span>, <span id=t_idt>out02</span>, <span id=t_idt>out11</span>, <span id=t_idt>out12</span>, <span id=t_idt>out21</span>, <span id=t_idt>out22</span>, <span id=t_idt>out31</span>, <span id=t_idt>out32</span>, <span id=t_idt>out41</span>, <span id=t_idt>out42</span>, <span id=t_idt>out51</span>, <span id=t_idt>out52</span>, <span id=t_idt>out61</span>, <span id=t_idt>out62</span>, <span id=t_idt>out71</span>, <span id=t_idt>out72</span>;
+<a name='line50'></a>
+<a name='line51'></a><span id=t_idt>nand4 u11(Inn0</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>0</span>], <span id=t_idt>out01</span>);     
+<a name='line52'></a><span id=t_idt>nand4 u12(Inn4</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>0</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>0</span>], <span id=t_idt>out02</span>);   
+<a name='line53'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>0</span>], <span id=t_idt>out01</span>, <span id=t_idt>out02</span>);
+<a name='line54'></a>
+<a name='line55'></a>
+<a name='line56'></a><span id=t_idt>nand4 u13(Inn0</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>1</span>], <span id=t_idt>out11</span>);
+<a name='line57'></a><span id=t_idt>nand4 u14(Inn4</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>1</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>1</span>], <span id=t_idt>out12</span>);   
+<a name='line58'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>1</span>], <span id=t_idt>out11</span>, <span id=t_idt>out12</span>);
+<a name='line59'></a>
+<a name='line60'></a><span id=t_idt>nand4 u15(Inn0</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>2</span>], <span id=t_idt>out21</span>);
+<a name='line61'></a><span id=t_idt>nand4 u16(Inn4</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>2</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>2</span>], <span id=t_idt>out22</span>);   
+<a name='line62'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>2</span>], <span id=t_idt>out21</span>, <span id=t_idt>out22</span>);
+<a name='line63'></a>
+<a name='line64'></a><span id=t_idt>nand4 u17(Inn0</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>3</span>], <span id=t_idt>out31</span>);
+<a name='line65'></a><span id=t_idt>nand4 u18(Inn4</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>3</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>3</span>], <span id=t_idt>out32</span>);   
+<a name='line66'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>3</span>], <span id=t_idt>out31</span>, <span id=t_idt>out32</span>);
+<a name='line67'></a>
+<a name='line68'></a><span id=t_idt>nand4 u19(Inn0</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>4</span>], <span id=t_idt>out41</span>);
+<a name='line69'></a><span id=t_idt>nand4 u20(Inn4</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>4</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>4</span>], <span id=t_idt>out42</span>);   
+<a name='line70'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>4</span>], <span id=t_idt>out41</span>, <span id=t_idt>out42</span>);
+<a name='line71'></a>
+<a name='line72'></a><span id=t_idt>nand4 u21(Inn0</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>5</span>], <span id=t_idt>out51</span>);
+<a name='line73'></a><span id=t_idt>nand4 u22(Inn4</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>5</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>5</span>], <span id=t_idt>out52</span>);   
+<a name='line74'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>5</span>], <span id=t_idt>out51</span>, <span id=t_idt>out52</span>);
+<a name='line75'></a>
+<a name='line76'></a><span id=t_idt>nand4 u23(Inn0</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>6</span>], <span id=t_idt>out61</span>);
+<a name='line77'></a><span id=t_idt>nand4 u24(Inn4</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>6</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>6</span>], <span id=t_idt>out62</span>);   
+<a name='line78'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>6</span>], <span id=t_idt>out61</span>, <span id=t_idt>out62</span>);
+<a name='line79'></a>
+<a name='line80'></a><span id=t_idt>nand4 u25(Inn0</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn1</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn2</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn3</span>[<span id=t_cns>7</span>], <span id=t_idt>out71</span>);
+<a name='line81'></a><span id=t_idt>nand4 u26(Inn4</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn5</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn6</span>[<span id=t_cns>7</span>], <span id=t_idt>Inn7</span>[<span id=t_cns>7</span>], <span id=t_idt>out72</span>);   
+<a name='line82'></a><span id=t_kwd>or</span> (<span id=t_idt>Output</span>[<span id=t_cns>7</span>], <span id=t_idt>out71</span>, <span id=t_idt>out72</span>);
+<a name='line83'></a>
+<a name='line84'></a><span id=t_com>//}} End of automatically maintained section</span>
+<a name='line85'></a><span id=t_com>/*</span>
+<a name='line86'></a><span id=t_com>or4 u11(Inn0[0], Inn1[0], Inn2[0], Inn3[0], out01);   </span>
+<a name='line87'></a><span id=t_com>or4 u12(Inn4[0], Inn5[0], Inn6[0], Inn7[0], out02); </span>
+<a name='line88'></a><span id=t_com>or (Output[0], out01, out02);</span>
+<a name='line89'></a>
+<a name='line90'></a>
+<a name='line91'></a><span id=t_com></span><span id=t_com></span><span id=t_com>or4 u13(Inn0[1], Inn1[1], Inn2[1], Inn3[1], out11);</span>
+<a name='line92'></a><span id=t_com>or4 u14(Inn4[1], Inn5[1], Inn6[1], Inn7[1], out12); </span>
+<a name='line93'></a><span id=t_com>or (Output[1], out11, out12);</span>
+<a name='line94'></a>
+<a name='line95'></a><span id=t_com></span><span id=t_com>or4 u15(Inn0[2], Inn1[2], Inn2[2], Inn3[2], out21);</span>
+<a name='line96'></a><span id=t_com>or4 u16(Inn4[2], Inn5[2], Inn6[2], Inn7[2], out22); </span>
+<a name='line97'></a><span id=t_com>or (Output[2], out21, out22);</span>
+<a name='line98'></a>
+<a name='line99'></a><span id=t_com></span><span id=t_com>or4 u17(Inn0[3], Inn1[3], Inn2[3], Inn3[3], out31);</span>
+<a name='line100'></a><span id=t_com>or4 u18(Inn4[3], Inn5[3], Inn6[3], Inn7[3], out32); </span>
+<a name='line101'></a><span id=t_com>or (Output[3], out31, out32);</span>
+<a name='line102'></a>
+<a name='line103'></a><span id=t_com></span><span id=t_com>or4 u19(Inn0[4], Inn1[4], Inn2[4], Inn3[4], out41);</span>
+<a name='line104'></a><span id=t_com>or4 u20(Inn4[4], Inn5[4], Inn6[4], Inn7[4], out42); </span>
+<a name='line105'></a><span id=t_com>or (Output[4], out41, out42);</span>
+<a name='line106'></a>
+<a name='line107'></a><span id=t_com></span><span id=t_com>or4 u21(Inn0[5], Inn1[5], Inn2[5], Inn3[5], out51);</span>
+<a name='line108'></a><span id=t_com>or4 u22(Inn4[5], Inn5[5], Inn6[5], Inn7[5], out52); </span>
+<a name='line109'></a><span id=t_com>or (Output[5], out51, out52);</span>
+<a name='line110'></a>
+<a name='line111'></a><span id=t_com></span><span id=t_com>or4 u23(Inn0[6], Inn1[6], Inn2[6], Inn3[6], out61);</span>
+<a name='line112'></a><span id=t_com>or4 u24(Inn4[6], Inn5[6], Inn6[6], Inn7[6], out62); </span>
+<a name='line113'></a><span id=t_com>or (Output[6], out61, out62);</span>
+<a name='line114'></a>
+<a name='line115'></a><span id=t_com></span><span id=t_com>or4 u25(Inn0[7], Inn1[7], Inn2[7], Inn3[7], out71);</span>
+<a name='line116'></a><span id=t_com>or4 u26(Inn4[7], Inn5[7], Inn6[7], Inn7[7], out72); </span>
+<a name='line117'></a><span id=t_com>or (Output[7], out71, out72);</span>
+<a name='line118'></a><span id=t_com>*/</span>
+<a name='line119'></a><span id=t_com>// Enter your statements here //</span>
+<a name='line120'></a>
+<a name='line121'></a><span id=t_kwd>endmodule</span>
+<a name='line122'></a>
+</pre>
+<br/>Active-HDL Student Edition<br/>
+</body>
+</html>

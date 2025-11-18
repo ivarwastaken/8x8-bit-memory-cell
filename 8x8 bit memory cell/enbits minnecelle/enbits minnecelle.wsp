@@ -1,0 +1,89 @@
+[CACHESIMPLE|Aldec.SymbolsCommands.7]
+Built-in symbols=0
+enbits_minnecelle=0
+[COMPILESTATUS|.\src\Verilog design.v]
+FileTimeLow=2417815344
+FileTimeHigh=31139224
+Status=Modified
+[COMPILESTATUS|.\src\enbits_minnecelle.v]
+FileTimeLow=983899594
+FileTimeHigh=31143755
+Status=Modified
+[COMPILESTATUS|.\src\testbench.v]
+FileTimeLow=899865886
+FileTimeHigh=31144165
+Status=Compiled
+[COMPILESTATUS|.\..\..\..\..\Users\ivar\Pictures\simulationbitcell.awc]
+FileTimeLow=4017673719
+FileTimeHigh=31139441
+Status=Modified
+[General]
+CurrentVersion=103
+[CACHEDOC|Aldec.Project.Generic.7|.\enbits minnecelle\enbits minnecelle.adf|]
+Path=/testbench
+[Gui config]
+RunFor=100 ns
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\enbits minnecelle\src/enbits_minnecelle.v|]
+CurrentLine=38
+CurrentColumn=21
+Bookmarks=-1
+BookmarksLength=3
+ZoomFactor=0
+Frame=0
+WindowWorkspaceInfo="LAAAAAAAAAABAAAA/////////////////////ycBAACZAAAA/wQAAPIBAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAyAAAAAAAAAAAAAAAyAAAAMgAAAAAAAAAAAAAAAAAAAAAAAAACQAAAAEAAAAAAAAAAAAAAA=="
+[OPENDOC|Aldec.Hde.HdePlugIn.7|.\enbits minnecelle\src/testbench.v|]
+CurrentLine=15
+CurrentColumn=22
+Bookmarks=-1
+BookmarksLength=3
+ZoomFactor=0
+Frame=0
+WindowWorkspaceInfo="LAAAAAAAAAABAAAA/////////////////////ycBAACZAAAA/wQAAPIBAAAAAAAAAAAAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAyAAAAAAAAAAAAAAAyAAAAMgAAAAAAAAAAAAAAAAAAAAAAAAACQAAAAEAAAAAAAAAAAAAAA=="
+[COMPILESTATUS|.\src\8-bit work memory cell.v]
+FileTimeLow=3924951253
+FileTimeHigh=31143755
+Status=Compiled
+[COMPILESTATUS|.\src\enbits_minnecelle.v]
+FileTimeLow=16928732
+FileTimeHigh=31143756
+Status=Compiled
+[COMPILESTATUS|.\src\8-bit work memory cell.v]
+FileTimeLow=3525951352
+FileTimeHigh=31144006
+Status=Compiled
+[COMPILESTATUS|.\src\Dekoder.v]
+FileTimeLow=2305366757
+FileTimeHigh=31143758
+Status=Compiled
+[COMPILESTATUS|.\src\FSM.v]
+FileTimeLow=2922505347
+FileTimeHigh=31143954
+Status=Error
+[COMPILESTATUS|.\src\D-latch.v]
+FileTimeLow=3250442989
+FileTimeHigh=31144006
+Status=Compiled
+[COMPILESTATUS|.\src\8x8 bitcell.v]
+FileTimeLow=3248334248
+FileTimeHigh=31144171
+Status=Compiled
+[COMPILESTATUS|.\src\or4.v]
+FileTimeLow=264985767
+FileTimeHigh=31144043
+Status=Compiled
+[COMPILESTATUS|.\src\Dekoder.v]
+FileTimeLow=3193124161
+FileTimeHigh=31144006
+Status=Compiled
+[COMPILESTATUS|.\src\FSM.v]
+FileTimeLow=1561176801
+FileTimeHigh=31144190
+Status=Compiled
+[COMPILESTATUS|.\src\Output.v]
+FileTimeLow=2967651955
+FileTimeHigh=31144194
+Status=Compiled
+[COMPILESTATUS|.\src\testbench.v]
+FileTimeLow=3277094135
+FileTimeHigh=31144195
+Status=Compiled

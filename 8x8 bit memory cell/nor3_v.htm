@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>nor3.v</title>
+<style>
+body   { color: #000000; background-color: #FFFFFF }
+pre    { font-family: DejaVu Sans Mono, monospace; font-size: 10pt; }
+#t_com { color: #008000; font-style: italic; }
+#t_kwd { color: #0000FF; }
+#t_cns { color: #848484; }
+#t_idt { }
+#t_msb { }
+#t_dir { color: #6B6D9C; }
+#t_sdt { font-weight: bold; }
+#t_sdv { }
+#t_sdf { }
+#t_sys { color: #6B6D9C; }
+</style>
+<meta name="Author" content="ivar@holsvik.com, NTNU">
+<meta name="Generator" content="Active-HDL, Version 15.0.261.9132, %COPYRIGHT%">
+</head>
+<body>
+<br/>Active-HDL Student Edition<br/>
+<pre>
+<a name='line1'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line2'></a><span id=t_com>//</span>
+<a name='line3'></a><span id=t_com>// Title       : nor3</span>
+<a name='line4'></a><span id=t_com>// Design      : enbits minnecelle</span>
+<a name='line5'></a><span id=t_com>// Author      : ivar@holsvik.com</span>
+<a name='line6'></a><span id=t_com>// Company     : NTNU</span>
+<a name='line7'></a><span id=t_com>//</span>
+<a name='line8'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line9'></a><span id=t_com>//</span>
+<a name='line10'></a><span id=t_com>// File        : c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/nor3.v</span>
+<a name='line11'></a><span id=t_com>// Generated   : Mon Nov 18 15:44:21 2024</span>
+<a name='line12'></a><span id=t_com>// From        : Interface description file</span>
+<a name='line13'></a><span id=t_com>// By          : ItfToHdl ver. 1.0</span>
+<a name='line14'></a><span id=t_com>//</span>
+<a name='line15'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line16'></a><span id=t_com>//</span>
+<a name='line17'></a><span id=t_com>// Description : </span>
+<a name='line18'></a><span id=t_com>//</span>
+<a name='line19'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line20'></a>
+<a name='line21'></a><span id=t_msb>`timescale</span> <span id=t_cns>1</span><span id=t_idt>ps</span> / <span id=t_cns>1</span><span id=t_idt>ps</span>
+<a name='line22'></a>
+<a name='line23'></a><span id=t_com>//{{ Section below this comment is automatically maintained</span>
+<a name='line24'></a><span id=t_com>//    and may be overwritten</span>
+<a name='line25'></a><span id=t_com>//{module {nor3}}</span>
+<a name='line26'></a>
+<a name='line27'></a><span id=t_kwd>module</span> <span id=t_idt>nor3</span> (<span id=t_idt>Out</span>, <span id=t_idt>inn0</span>, <span id=t_idt>inn1</span>, <span id=t_idt>inn2</span>); 
+<a name='line28'></a>    
+<a name='line29'></a>    <span id=t_kwd>input</span> <span id=t_idt>inn0</span>;
+<a name='line30'></a>    <span id=t_kwd>wire</span> <span id=t_idt>inn0</span>;
+<a name='line31'></a>    <span id=t_kwd>input</span> <span id=t_idt>inn1</span>;
+<a name='line32'></a>    <span id=t_kwd>wire</span> <span id=t_idt>inn1</span>;
+<a name='line33'></a>    <span id=t_kwd>input</span> <span id=t_idt>inn2</span>;
+<a name='line34'></a>    <span id=t_kwd>wire</span> <span id=t_idt>inn2</span>;
+<a name='line35'></a>    <span id=t_kwd>output</span> <span id=t_idt>Out</span>;
+<a name='line36'></a>    <span id=t_kwd>wire</span> <span id=t_idt>Out</span>;
+<a name='line37'></a>    
+<a name='line38'></a>    <span id=t_kwd>wire</span> <span id=t_idt>inn01</span>, <span id=t_idt>ninn01</span>;
+<a name='line39'></a>    
+<a name='line40'></a>    <span id=t_kwd>nor</span> (<span id=t_idt>inn01</span>, <span id=t_idt>inn0</span>, <span id=t_idt>inn1</span>);   
+<a name='line41'></a>    <span id=t_kwd>not</span> (<span id=t_idt>ninn01</span>, <span id=t_idt>inn01</span>);
+<a name='line42'></a>    <span id=t_kwd>nor</span> (<span id=t_idt>Out</span>, <span id=t_idt>ninn01</span>, <span id=t_idt>inn2</span>);
+<a name='line43'></a>
+<a name='line44'></a>
+<a name='line45'></a><span id=t_com>//}} End of automatically maintained section</span>
+<a name='line46'></a>
+<a name='line47'></a><span id=t_com>// Enter your statements here //</span>
+<a name='line48'></a>
+<a name='line49'></a><span id=t_kwd>endmodule</span>
+<a name='line50'></a>
+</pre>
+<br/>Active-HDL Student Edition<br/>
+</body>
+</html>

@@ -1,0 +1,49 @@
+-------------------------------------------------------------------------------
+--
+-- Title      : Design Flow Manager settings and simulation libraries
+-- Active-HDL : 15.0.261.9132
+-- Workspace  : Ic_prosjekt
+-- Design     : enbits minnecelle
+-- Author     : ivar
+-- Company    : NTNU
+-- Date       : 2024-10-25 02:20:53
+--
+-------------------------------------------------------------------------------
+1. Design Flow Manager Settings
+-----------------------------
+Language           | VERILOG
+Flow Type          | HDL
+C Synthesis        | <none>  
+HDL Synthesis      | <none>  
+Physical Synthesis | <none>  
+Implementation     | <none>  
+Family Name        | 
+-----------------------------
+
+2. Working Library: enbits_minnecelle
+Active-HDL 15.0.261.9132 2024-10-24 14:45:22
+
+Elaboration top modules:
+Verilog Module                testbench
+
+
+-----------------------------------------------------------------------------------------------------
+Verilog Module          | Library           | Info | Compiler Version          | Compilation Options
+-----------------------------------------------------------------------------------------------------
+testbench               | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+\enbits_minnecelle\\ \  | enbits_minnecelle |      | 15.0.261.9132 (Windows64) | -O2 -sv2k17
+-----------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------
+Library                 | Comment
+-----------------------------------------------------------------------------------------------------
+enbits_minnecelle       | None
+-----------------------------------------------------------------------------------------------------
+
+
+Simulation Options: asim -O5 +access +r +m+testbench testbench
+
+
+The performance of simulation is reduced. Version Student Edition
+
+

@@ -1,0 +1,368 @@
+<html>
+<head>
+<title>testbench.v</title>
+<style>
+body   { color: #000000; background-color: #FFFFFF }
+pre    { font-family: DejaVu Sans Mono, monospace; font-size: 10pt; }
+#t_com { color: #008000; font-style: italic; }
+#t_kwd { color: #0000FF; }
+#t_cns { color: #848484; }
+#t_idt { }
+#t_msb { }
+#t_dir { color: #6B6D9C; }
+#t_sdt { font-weight: bold; }
+#t_sdv { }
+#t_sdf { }
+#t_sys { color: #6B6D9C; }
+</style>
+<meta name="Author" content="ivar@holsvik.com, NTNU">
+<meta name="Generator" content="Active-HDL, Version 15.0.261.9132, %COPYRIGHT%">
+</head>
+<body>
+<br/>Active-HDL Student Edition<br/>
+<pre>
+<a name='line1'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line2'></a><span id=t_com>//</span>
+<a name='line3'></a><span id=t_com>// Title       : testbench</span>
+<a name='line4'></a><span id=t_com>// Design      : enbits minnecelle</span>
+<a name='line5'></a><span id=t_com>// Author      : ivar@holsvik.com</span>
+<a name='line6'></a><span id=t_com>// Company     : NTNU</span>
+<a name='line7'></a><span id=t_com>//</span>
+<a name='line8'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line9'></a><span id=t_com>//</span>
+<a name='line10'></a><span id=t_com>// File        : c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/testbench.v</span>
+<a name='line11'></a><span id=t_com>// Generated   : Thu Oct 24 00:59:03 2024</span>
+<a name='line12'></a><span id=t_com>// From        : Interface description file</span>
+<a name='line13'></a><span id=t_com>// By          : ItfToHdl ver. 1.0</span>
+<a name='line14'></a><span id=t_com>//</span>
+<a name='line15'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line16'></a><span id=t_com>//</span>
+<a name='line17'></a><span id=t_com>// Description : </span>
+<a name='line18'></a><span id=t_com>//</span>
+<a name='line19'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line20'></a>
+<a name='line21'></a><span id=t_msb>`timescale</span> <span id=t_cns>1</span><span id=t_idt>ps</span> / <span id=t_cns>1</span><span id=t_idt>ps</span>
+<a name='line22'></a>
+<a name='line23'></a><span id=t_com>//{{ Section below this comment is automatically maintained</span>
+<a name='line24'></a><span id=t_com>//    and may be overwritten</span>
+<a name='line25'></a><span id=t_com>//{module {testbench}}   </span>
+<a name='line26'></a>    
+<a name='line27'></a>
+<a name='line28'></a>
+<a name='line29'></a><span id=t_kwd>module</span> <span id=t_idt>testbench</span>;
+<a name='line30'></a>
+<a name='line31'></a>    
+<a name='line32'></a>    <span id=t_kwd>reg</span> <span id=t_idt>Inn</span>, <span id=t_idt>op</span>, <span id=t_idt>sel</span>;          
+<a name='line33'></a>    <span id=t_kwd>wire</span> <span id=t_idt>Out</span>;            
+<a name='line34'></a>    
+<a name='line35'></a>    
+<a name='line36'></a>    <span id=t_idt>\enbits_minnecelle\ uut</span> (   
+<a name='line37'></a>    .<span id=t_idt>Inn(Inn</span>),
+<a name='line38'></a>    .<span id=t_idt>op(op</span>),
+<a name='line39'></a>    .<span id=t_idt>sel(sel</span>),
+<a name='line40'></a>    .<span id=t_idt>Out(Out</span>)
+<a name='line41'></a>    );
+<a name='line42'></a>  
+<a name='line43'></a> 
+<a name='line44'></a>    <span id=t_kwd>initial begin</span>
+<a name='line45'></a>      <span id=t_sdt>$monitor</span>(<span id=t_cns>"Time: %0t | Inn: %b, sel: %b, op: %b -&gt; Out: %b"</span>, <span id=t_sdt>$time</span>, <span id=t_idt>Inn</span>, <span id=t_idt>op</span>, <span id=t_idt>sel</span>, <span id=t_idt>Out</span>);
+<a name='line46'></a>      
+<a name='line47'></a>      <span id=t_kwd>for</span> (<span id=t_kwd>int</span> <span id=t_idt>i</span> = <span id=t_cns>0</span>; <span id=t_idt>i</span> &lt; <span id=t_cns>8</span>; <span id=t_idt>i</span> = <span id=t_idt>i</span> + <span id=t_cns>1</span>) <span id=t_kwd>begin</span>
+<a name='line48'></a>        {<span id=t_idt>Inn</span>, <span id=t_idt>op</span>, <span id=t_idt>sel</span>} = <span id=t_idt>i</span>;  
+<a name='line49'></a>        #<span id=t_cns>10000</span>;
+<a name='line50'></a>      <span id=t_kwd>end</span>
+<a name='line51'></a>      
+<a name='line52'></a>      <span id=t_idt>sel</span> = <span id=t_cns>1</span>; <span id=t_idt>op</span> = <span id=t_cns>0</span>;
+<a name='line53'></a>      #<span id=t_cns>10000</span>;        
+<a name='line54'></a>      <span id=t_idt>sel</span> = <span id=t_cns>1</span>; <span id=t_idt>op</span> = <span id=t_cns>1</span>; <span id=t_idt>Inn</span> = <span id=t_cns>0</span>;    
+<a name='line55'></a>      #<span id=t_cns>10000</span>;
+<a name='line56'></a>      <span id=t_idt>sel</span> = <span id=t_cns>1</span>; <span id=t_idt>op</span> = <span id=t_cns>0</span>;
+<a name='line57'></a>      #<span id=t_cns>10000</span>;
+<a name='line58'></a>      <span id=t_sdt>$finish</span>;
+<a name='line59'></a>    <span id=t_kwd>end</span>
+<a name='line60'></a><span id=t_com>/*</span>
+<a name='line61'></a><span id=t_com>    </span>
+<a name='line62'></a><span id=t_com>// Fsm testbench</span>
+<a name='line63'></a>
+<a name='line64'></a><span id=t_com></span><span id=t_com>    reg op, sel, clk, reset;     </span>
+<a name='line65'></a><span id=t_com>    wire rw, valid, dwrite;</span>
+<a name='line66'></a>
+<a name='line67'></a><span id=t_com></span><span id=t_com>    FSM uut (</span>
+<a name='line68'></a><span id=t_com>    .op(op),</span>
+<a name='line69'></a><span id=t_com>    .select(sel),</span>
+<a name='line70'></a><span id=t_com>    .clk(clk),</span>
+<a name='line71'></a><span id=t_com>    .reset(reset),</span>
+<a name='line72'></a><span id=t_com>    .valid(valid),</span>
+<a name='line73'></a><span id=t_com>    .rw(rw),</span>
+<a name='line74'></a><span id=t_com>    .dwrite(dwrite)</span>
+<a name='line75'></a><span id=t_com>    );     </span>
+<a name='line76'></a><span id=t_com>    </span>
+<a name='line77'></a><span id=t_com>    always </span>
+<a name='line78'></a><span id=t_com>    begin  </span>
+<a name='line79'></a><span id=t_com>        #9999 clk = 0;</span>
+<a name='line80'></a><span id=t_com>        #9999 clk = 1;</span>
+<a name='line81'></a><span id=t_com>    end</span>
+<a name='line82'></a><span id=t_com>    </span>
+<a name='line83'></a><span id=t_com>    initial begin    </span>
+<a name='line84'></a><span id=t_com>        </span>
+<a name='line85'></a><span id=t_com>    </span>
+<a name='line86'></a><span id=t_com>        #10000</span>
+<a name='line87'></a><span id=t_com>        for (int i = 7; i &gt; 0; i = i - 1) begin</span>
+<a name='line88'></a><span id=t_com>            {reset, sel, op} = i;  // Assign different binary values to sel, op, clk</span>
+<a name='line89'></a><span id=t_com>            #10000; </span>
+<a name='line90'></a><span id=t_com>            </span>
+<a name='line91'></a><span id=t_com>        </span>
+<a name='line92'></a><span id=t_com>       </span>
+<a name='line93'></a><span id=t_com>        end</span>
+<a name='line94'></a><span id=t_com>         </span>
+<a name='line95'></a><span id=t_com>        op = 1; sel = 1;</span>
+<a name='line96'></a><span id=t_com>        #10000;</span>
+<a name='line97'></a><span id=t_com>        #10000; </span>
+<a name='line98'></a><span id=t_com>        #10000; </span>
+<a name='line99'></a><span id=t_com>        #10000; </span>
+<a name='line100'></a><span id=t_com>        #10000; </span>
+<a name='line101'></a><span id=t_com>        </span>
+<a name='line102'></a><span id=t_com>             </span>
+<a name='line103'></a><span id=t_com>        #10000 sel = 0; op = 0; reset = 1;  </span>
+<a name='line104'></a><span id=t_com>        #10000 sel = 0; op = 0; reset = 1;</span>
+<a name='line105'></a><span id=t_com>        #10000 sel = 0; op = 0; reset = 1;</span>
+<a name='line106'></a><span id=t_com>        #10000 sel = 0; op = 0; reset = 1; </span>
+<a name='line107'></a><span id=t_com>        #10000 sel = 0; op = 0; reset = 0; </span>
+<a name='line108'></a><span id=t_com>        #10000 sel = 1; op = 1; reset = 0; </span>
+<a name='line109'></a><span id=t_com>        #10000 sel = 1; op = 1; reset = 0; </span>
+<a name='line110'></a><span id=t_com>  </span>
+<a name='line111'></a><span id=t_com>        </span>
+<a name='line112'></a><span id=t_com>        </span>
+<a name='line113'></a><span id=t_com>        $finish;</span>
+<a name='line114'></a><span id=t_com>    end</span>
+<a name='line115'></a><span id=t_com>    </span>
+<a name='line116'></a><span id=t_com>    </span>
+<a name='line117'></a><span id=t_com>    </span>
+<a name='line118'></a><span id=t_com>    //dekoder testbench</span>
+<a name='line119'></a><span id=t_com>    </span>
+<a name='line120'></a><span id=t_com>    reg Adr0, Adr1, Adr2;</span>
+<a name='line121'></a><span id=t_com>    wire [0:7] Adr;</span>
+<a name='line122'></a><span id=t_com>    </span>
+<a name='line123'></a><span id=t_com>    Dekoder uut (</span>
+<a name='line124'></a><span id=t_com>    .adr0(Adr0),</span>
+<a name='line125'></a><span id=t_com>    .adr1(Adr1),</span>
+<a name='line126'></a><span id=t_com>    .adr2(Adr2),</span>
+<a name='line127'></a><span id=t_com>    .Adr(Adr)</span>
+<a name='line128'></a><span id=t_com>    );</span>
+<a name='line129'></a><span id=t_com>    </span>
+<a name='line130'></a><span id=t_com>    initial begin</span>
+<a name='line131'></a><span id=t_com>      $monitor("Time: %0t | Adr0: %b, Adr1: %b, Adr2: %b -&gt; Adr[0]: %b,%b,%b,%b,%b,%b,%b,%b", $time, Adr0, Adr1, Adr2, Adr[0], Adr[1], Adr[2], Adr[3], Adr[4], Adr[5], Adr[6], Adr[7]);</span>
+<a name='line132'></a><span id=t_com>      </span>
+<a name='line133'></a><span id=t_com>      // Test all possible input combinations automatically</span>
+<a name='line134'></a><span id=t_com>      for (int i = 8; i &gt; 0; i = i - 1) begin</span>
+<a name='line135'></a><span id=t_com>        {Adr2, Adr1, Adr0} = i;  // Assign different binary values to a and b</span>
+<a name='line136'></a><span id=t_com>        #10000;</span>
+<a name='line137'></a><span id=t_com>      end</span>
+<a name='line138'></a><span id=t_com>      </span>
+<a name='line139'></a><span id=t_com>      $finish;</span>
+<a name='line140'></a><span id=t_com>    end      </span>
+<a name='line141'></a><span id=t_com>    </span>
+<a name='line142'></a><span id=t_com>    </span>
+<a name='line143'></a><span id=t_com>    // bench 8bit</span>
+<a name='line144'></a><span id=t_com>    </span>
+<a name='line145'></a><span id=t_com>    reg rw, sel;</span>
+<a name='line146'></a><span id=t_com>    reg [0:7] Input;</span>
+<a name='line147'></a><span id=t_com>    wire [0:7] Output;</span>
+<a name='line148'></a><span id=t_com>    </span>
+<a name='line149'></a><span id=t_com>    </span>
+<a name='line150'></a><span id=t_com>    \8-bit_work_memory_cell\ uut ( </span>
+<a name='line151'></a><span id=t_com>    .rw(rw),</span>
+<a name='line152'></a><span id=t_com>    .sel(sel),</span>
+<a name='line153'></a><span id=t_com>    .Input(Input),</span>
+<a name='line154'></a><span id=t_com>    .Output(Output)</span>
+<a name='line155'></a><span id=t_com>    );</span>
+<a name='line156'></a><span id=t_com>    </span>
+<a name='line157'></a><span id=t_com>    initial begin</span>
+<a name='line158'></a><span id=t_com>        </span>
+<a name='line159'></a><span id=t_com>        $monitor("Time: %0t | Input: %b,%b,%b,%b,%b,%b,%b,%b, sel: %b, rw: %b -&gt; Output: %b,%b,%b,%b,%b,%b,%b,%b, ", $time, Input[0],Input[1],Input[2],Input[3],Input[4],Input[5],Input[6],Input[7], rw, sel, Output[0], Output[1], Output[2], Output[3], Output[4], Output[5], Output[6], Output[7]);</span>
+<a name='line160'></a><span id=t_com>        </span>
+<a name='line161'></a><span id=t_com>        Input[0] = 0; Input[1] = 1; Input[2] =  1; Input[3] = 0; Input[4] = 1; Input[5] = 0; Input[6] = 0; Input[7] = 1; rw = 1; sel = 1;</span>
+<a name='line162'></a><span id=t_com>        #100</span>
+<a name='line163'></a><span id=t_com>        rw = 0;</span>
+<a name='line164'></a><span id=t_com>        sel = 1;</span>
+<a name='line165'></a><span id=t_com>        #100</span>
+<a name='line166'></a><span id=t_com>    $finish;</span>
+<a name='line167'></a><span id=t_com>    end    </span>
+<a name='line168'></a><span id=t_com>    </span>
+<a name='line169'></a><span id=t_com>    </span>
+<a name='line170'></a><span id=t_com>    </span>
+<a name='line171'></a>
+<a name='line172'></a><span id=t_com></span><span id=t_com>    </span>
+<a name='line173'></a>
+<a name='line174'></a><span id=t_com></span><span id=t_com>    //Output</span>
+<a name='line175'></a><span id=t_com>    </span>
+<a name='line176'></a><span id=t_com>    </span>
+<a name='line177'></a><span id=t_com>    reg [0:7] Inn1;       </span>
+<a name='line178'></a><span id=t_com>    reg [0:7] Inn2;</span>
+<a name='line179'></a><span id=t_com>    reg [0:7] Inn3;</span>
+<a name='line180'></a><span id=t_com>    reg [0:7] Inn4;</span>
+<a name='line181'></a><span id=t_com>    reg [0:7] Inn5;</span>
+<a name='line182'></a><span id=t_com>    reg [0:7] Inn6;</span>
+<a name='line183'></a><span id=t_com>    reg [0:7] Inn7;</span>
+<a name='line184'></a><span id=t_com>    reg [0:7] Inn0;</span>
+<a name='line185'></a><span id=t_com>    </span>
+<a name='line186'></a><span id=t_com>    wire [0:7] o;</span>
+<a name='line187'></a><span id=t_com>    </span>
+<a name='line188'></a><span id=t_com>    </span>
+<a name='line189'></a><span id=t_com>    Output uut ( </span>
+<a name='line190'></a><span id=t_com>    .Inn0(Inn0),</span>
+<a name='line191'></a><span id=t_com>    .Inn1(Inn1),</span>
+<a name='line192'></a><span id=t_com>    .Inn2(Inn2),</span>
+<a name='line193'></a><span id=t_com>    .Inn3(Inn3),</span>
+<a name='line194'></a><span id=t_com>    .Inn4(Inn4),</span>
+<a name='line195'></a><span id=t_com>    .Inn5(Inn5),</span>
+<a name='line196'></a><span id=t_com>    .Inn6(Inn6),</span>
+<a name='line197'></a><span id=t_com>    .Inn7(Inn7),</span>
+<a name='line198'></a><span id=t_com>    .Output(o)</span>
+<a name='line199'></a><span id=t_com>    );</span>
+<a name='line200'></a><span id=t_com>    </span>
+<a name='line201'></a><span id=t_com>    initial begin</span>
+<a name='line202'></a><span id=t_com>        </span>
+<a name='line203'></a><span id=t_com>        $monitor("Time: %0t |  Inn0: %b,%b,%b,%b,%b,%b,%b,%b,, Inn1: %b,%b,%b,%b,%b,%b,%b,%b,  Inn2: %b,%b,%b,%b,%b,%b,%b,%b,  Inn3: %b,%b,%b,%b,%b,%b,%b,%b, Inn4: %b,%b,%b,%b,%b,%b,%b,%b,  Inn5: %b,%b,%b,%b,%b,%b,%b,%b,  Inn6: %b,%b,%b,%b,%b,%b,%b,%b,  Inn7: %b,%b,%b,%b,%b,%b,%b,%b -&gt; o: %b,%b,%b,%b,%b,%b,%b,%b, ", $time, Inn0[0],Inn0[1],Inn0[2],Inn0[3],Inn0[4],Inn0[5],Inn0[6],Inn0[7], Inn1[0],Inn1[1],Inn1[2],Inn1[3],Inn1[4],Inn1[5],Inn1[6],Inn1[7], Inn2[0],Inn2[1],Inn2[2],Inn2[3],Inn2[4],Inn2[5],Inn2[6],Inn2[7], Inn3[0],Inn3[1],Inn3[2],Inn3[3],Inn3[4],Inn3[5],Inn3[6],Inn3[7],Inn4[0],Inn4[1],Inn4[2],Inn4[3],Inn4[4],Inn4[5],Inn4[6],Inn4[7],Inn5[0],Inn5[1],Inn5[2],Inn5[3],Inn5[4],Inn5[5],Inn5[6],Inn5[7],Inn6[0],Inn6[1],Inn6[2],Inn6[3],Inn6[4],Inn6[5],Inn6[6],Inn6[7],Inn7[0],Inn7[1],Inn7[2],Inn7[3],Inn7[4],Inn7[5],Inn7[6],Inn7[7], o[0], o[1], o[2], o[3], o[4],o[5], o[6], o[7]);    </span>
+<a name='line204'></a><span id=t_com>        </span>
+<a name='line205'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line206'></a><span id=t_com>            Inn0[i] = 1; </span>
+<a name='line207'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line208'></a><span id=t_com>            Inn1[i] = 1;  </span>
+<a name='line209'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line210'></a><span id=t_com>            Inn2[i] = 1;</span>
+<a name='line211'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line212'></a><span id=t_com>            Inn3[i] = 1;</span>
+<a name='line213'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line214'></a><span id=t_com>            Inn4[i] = 1;</span>
+<a name='line215'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line216'></a><span id=t_com>            Inn5[i] = 1;</span>
+<a name='line217'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line218'></a><span id=t_com>            Inn6[i] = 1;</span>
+<a name='line219'></a><span id=t_com>        foreach (Inn7[i])</span>
+<a name='line220'></a><span id=t_com>            Inn7[i] = 1;    </span>
+<a name='line221'></a><span id=t_com>            </span>
+<a name='line222'></a><span id=t_com>        for (int i = 1; i &lt; 2**8; i = i *2) begin</span>
+<a name='line223'></a><span id=t_com>            {Inn7[7], Inn6[6], Inn5[5], Inn4[4], Inn3[3], Inn2[2], Inn1[1], Inn0[0]} = (2**8-1-i);  // Assign different binary values to a and b</span>
+<a name='line224'></a><span id=t_com>            #100;</span>
+<a name='line225'></a><span id=t_com>        end</span>
+<a name='line226'></a><span id=t_com>        $finish;</span>
+<a name='line227'></a><span id=t_com>    end     </span>
+<a name='line228'></a><span id=t_com>    </span>
+<a name='line229'></a>
+<a name='line230'></a>
+<a name='line231'></a><span id=t_com></span><span id=t_com></span><span id=t_com>    </span>
+<a name='line232'></a><span id=t_com>    //8x8bit testbench</span>
+<a name='line233'></a><span id=t_com>    </span>
+<a name='line234'></a><span id=t_com>    </span>
+<a name='line235'></a><span id=t_com>    reg select, op, clk, reset;</span>
+<a name='line236'></a><span id=t_com>    reg [0:7] i;  </span>
+<a name='line237'></a><span id=t_com>    reg [0:2] Adr3;</span>
+<a name='line238'></a><span id=t_com>    wire [0:7] o;    </span>
+<a name='line239'></a><span id=t_com>    wire rw;</span>
+<a name='line240'></a><span id=t_com>    wire [0:7] sel; </span>
+<a name='line241'></a><span id=t_com>    </span>
+<a name='line242'></a><span id=t_com>    </span>
+<a name='line243'></a><span id=t_com>    \8x8_bitcell\  uut ( </span>
+<a name='line244'></a><span id=t_com>    .select(select),</span>
+<a name='line245'></a><span id=t_com>    .op(op),</span>
+<a name='line246'></a><span id=t_com>    .clk(clk), </span>
+<a name='line247'></a><span id=t_com>    .reset(reset),</span>
+<a name='line248'></a><span id=t_com>    .Input(i),</span>
+<a name='line249'></a><span id=t_com>    .Adr3(Adr3),</span>
+<a name='line250'></a><span id=t_com>    .Output(o),</span>
+<a name='line251'></a><span id=t_com>    .rw(rw),</span>
+<a name='line252'></a><span id=t_com>    .sel(sel)</span>
+<a name='line253'></a><span id=t_com>    );      </span>
+<a name='line254'></a><span id=t_com>    </span>
+<a name='line255'></a><span id=t_com>        always </span>
+<a name='line256'></a><span id=t_com>    begin  </span>
+<a name='line257'></a><span id=t_com>        #99 clk = 0;</span>
+<a name='line258'></a><span id=t_com>        #99 clk = 1;</span>
+<a name='line259'></a><span id=t_com>    end</span>
+<a name='line260'></a><span id=t_com>    </span>
+<a name='line261'></a><span id=t_com>    initial begin</span>
+<a name='line262'></a><span id=t_com>        </span>
+<a name='line263'></a><span id=t_com>        $monitor("Time: %0t | select: %b, op: %b, clk: %b, reset: %b, i: %b,%b,%b,%b,%b,%b,%b,%b, Adr3: %b,%b,%b -&gt; o: %b,%b,%b,%b,%b,%b,%b,%b, rw: %b, sel:  %b,%b,%b,%b,%b,%b,%b,%b ", $time, select, op, clk, reset,  i[0],i[1],i[2],i[3],i[4],i[5],i[6],i[7], Adr3[0], Adr3[1], Adr3[2], o[0], o[1], o[2], o[3], o[4], o[5], o[6], o[7], rw, sel[0], sel[1], sel[2], sel[3], sel[4], sel[5], sel[6], sel[7]); </span>
+<a name='line264'></a><span id=t_com>        </span>
+<a name='line265'></a><span id=t_com>        // test store and read names</span>
+<a name='line266'></a><span id=t_com>        </span>
+<a name='line267'></a><span id=t_com>        //reset Fsm</span>
+<a name='line268'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0; reset = 1;</span>
+<a name='line269'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 1;</span>
+<a name='line270'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0;i[2] =   0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0; ; reset = 1;</span>
+<a name='line271'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0;i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 1;</span>
+<a name='line272'></a><span id=t_com>                                                                                      </span>
+<a name='line273'></a><span id=t_com>        //write ivar kris                                                                                                                                                                                  </span>
+<a name='line274'></a><span id=t_com>        </span>
+<a name='line275'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0;                                    </span>
+<a name='line276'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 0; i[4] = 1; i[5] = 0; i[6] = 0; i[7] = 1; op = 1; select = 1;  reset = 0; </span>
+<a name='line277'></a><span id=t_com>           </span>
+<a name='line278'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0; </span>
+<a name='line279'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 1; i[4] = 0; i[5] = 1; i[6] = 1; i[7] = 0; op = 1; select = 1;  reset = 0;  </span>
+<a name='line280'></a><span id=t_com>        </span>
+<a name='line281'></a><span id=t_com>        </span>
+<a name='line282'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0; </span>
+<a name='line283'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 1; Adr3[2] = 0; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 1; op = 1; select = 1;  reset = 0;</span>
+<a name='line284'></a><span id=t_com>        </span>
+<a name='line285'></a><span id=t_com>         </span>
+<a name='line286'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0; </span>
+<a name='line287'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 0; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 1; i[4] = 0; i[5] = 0; i[6] = 1; i[7] = 0; op = 1; select= 1; reset = 0;</span>
+<a name='line288'></a><span id=t_com>        </span>
+<a name='line289'></a><span id=t_com>        </span>
+<a name='line290'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0;                                                                                                                                                                                                                         </span>
+<a name='line291'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 0; i[4] = 1; i[5] = 0; i[6] = 1; i[7] = 1; op = 1; select = 1;  reset = 0;  </span>
+<a name='line292'></a><span id=t_com>        </span>
+<a name='line293'></a><span id=t_com>        </span>
+<a name='line294'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0;</span>
+<a name='line295'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 1; i[4] = 0; i[5] = 0; i[6] = 1; i[7] = 0; op = 1; select = 1;  reset = 0; </span>
+<a name='line296'></a><span id=t_com>        </span>
+<a name='line297'></a><span id=t_com>        </span>
+<a name='line298'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0;  reset = 0;</span>
+<a name='line299'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 0; i[4] = 1; i[5] = 0; i[6] = 0; i[7] = 1; op = 1; select = 1; reset = 0;  </span>
+<a name='line300'></a><span id=t_com>        </span>
+<a name='line301'></a><span id=t_com>        </span>
+<a name='line302'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0; reset = 0;</span>
+<a name='line303'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 1; i[2] =  1; i[3] = 1; i[4] = 0; i[5] = 0; i[6] = 1; i[7] = 1; op = 1; select = 1;  reset = 0;  </span>
+<a name='line304'></a><span id=t_com>    </span>
+<a name='line305'></a><span id=t_com>        </span>
+<a name='line306'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 0; ; reset = 0; </span>
+<a name='line307'></a><span id=t_com>                                      </span>
+<a name='line308'></a><span id=t_com>        </span>
+<a name='line309'></a><span id=t_com>        </span>
+<a name='line310'></a><span id=t_com>    //output</span>
+<a name='line311'></a><span id=t_com>    </span>
+<a name='line312'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;   </span>
+<a name='line313'></a><span id=t_com>                                                                                                   </span>
+<a name='line314'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;        </span>
+<a name='line315'></a><span id=t_com>    </span>
+<a name='line316'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 1; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0; </span>
+<a name='line317'></a><span id=t_com>    </span>
+<a name='line318'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;  </span>
+<a name='line319'></a><span id=t_com>        </span>
+<a name='line320'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line321'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 0; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line322'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line323'></a><span id=t_com>        #100 Adr3[0] = 1; Adr3[1] = 1; Adr3[2] = 1; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line324'></a><span id=t_com>                                                                                                                                                                                              </span>
+<a name='line325'></a><span id=t_com>                                                                                                                                                                                        </span>
+<a name='line326'></a><span id=t_com>        //test overwrite fsm</span>
+<a name='line327'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 1; i[1] = 1; i[2] =  1; i[3] = 1; i[4] = 1; i[5] = 1; i[6] = 1; i[7] = 1; op= 1; select = 1;  </span>
+<a name='line328'></a><span id=t_com>        #76 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =   0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 1; select = 1; </span>
+<a name='line329'></a><span id=t_com>        #92  Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line330'></a><span id=t_com>        #100 Adr3[0] = 0; Adr3[1] = 0; Adr3[2] = 0; i[0] = 0; i[1] = 0; i[2] =  0; i[3] = 0; i[4] = 0; i[5] = 0; i[6] = 0; i[7] = 0; op = 0; select = 1;  reset = 0;</span>
+<a name='line331'></a><span id=t_com>                             </span>
+<a name='line332'></a><span id=t_com>                             </span>
+<a name='line333'></a><span id=t_com>                             </span>
+<a name='line334'></a><span id=t_com>        $finish;             </span>
+<a name='line335'></a><span id=t_com>    end</span>
+<a name='line336'></a><span id=t_com>    </span>
+<a name='line337'></a><span id=t_com>    */</span>
+<a name='line338'></a>    
+<a name='line339'></a><span id=t_kwd>endmodule</span>
+<a name='line340'></a>
+<a name='line341'></a>
+</pre>
+<br/>Active-HDL Student Edition<br/>
+</body>
+</html>

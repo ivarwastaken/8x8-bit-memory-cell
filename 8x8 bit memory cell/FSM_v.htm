@@ -1,0 +1,129 @@
+<html>
+<head>
+<title>FSM.v</title>
+<style>
+body   { color: #000000; background-color: #FFFFFF }
+pre    { font-family: DejaVu Sans Mono, monospace; font-size: 10pt; }
+#t_com { color: #008000; font-style: italic; }
+#t_kwd { color: #0000FF; }
+#t_cns { color: #848484; }
+#t_idt { }
+#t_msb { }
+#t_dir { color: #6B6D9C; }
+#t_sdt { font-weight: bold; }
+#t_sdv { }
+#t_sdf { }
+#t_sys { color: #6B6D9C; }
+</style>
+<meta name="Author" content="ivar@holsvik.com, NTNU">
+<meta name="Generator" content="Active-HDL, Version 15.0.261.9132, %COPYRIGHT%">
+</head>
+<body>
+<br/>Active-HDL Student Edition<br/>
+<pre>
+<a name='line1'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line2'></a><span id=t_com>//</span>
+<a name='line3'></a><span id=t_com>// Title       : FSM</span>
+<a name='line4'></a><span id=t_com>// Design      : enbits minnecelle</span>
+<a name='line5'></a><span id=t_com>// Author      : ivar@holsvik.com</span>
+<a name='line6'></a><span id=t_com>// Company     : NTNU</span>
+<a name='line7'></a><span id=t_com>//</span>
+<a name='line8'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line9'></a><span id=t_com>//</span>
+<a name='line10'></a><span id=t_com>// File        : c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/FSM.v</span>
+<a name='line11'></a><span id=t_com>// Generated   : Fri Nov 15 12:36:04 2024</span>
+<a name='line12'></a><span id=t_com>// From        : Interface description file</span>
+<a name='line13'></a><span id=t_com>// By          : ItfToHdl ver. 1.0</span>
+<a name='line14'></a><span id=t_com>//</span>
+<a name='line15'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line16'></a><span id=t_com>//</span>
+<a name='line17'></a><span id=t_com>// Description : </span>
+<a name='line18'></a><span id=t_com>//</span>
+<a name='line19'></a><span id=t_com>//-----------------------------------------------------------------------------</span>
+<a name='line20'></a>
+<a name='line21'></a><span id=t_msb>`timescale</span> <span id=t_cns>1</span><span id=t_idt>ps</span> / <span id=t_cns>1</span><span id=t_idt>ps</span>
+<a name='line22'></a>
+<a name='line23'></a><span id=t_com>//{{ Section below this comment is automatically maintained</span>
+<a name='line24'></a><span id=t_com>//    and may be overwritten</span>
+<a name='line25'></a><span id=t_com>//{module {FSM}}</span>
+<a name='line26'></a>
+<a name='line27'></a><span id=t_kwd>module</span> <span id=t_idt>FSM</span> ( <span id=t_idt>op</span> ,<span id=t_idt>select</span> ,<span id=t_idt>clk</span>, <span id=t_idt>reset</span> ,<span id=t_idt>valid</span> ,<span id=t_idt>rw</span>, <span id=t_idt>dwrite</span> );
+<a name='line28'></a>
+<a name='line29'></a><span id=t_kwd>input</span> <span id=t_idt>op</span>;
+<a name='line30'></a><span id=t_kwd>wire</span> <span id=t_idt>op</span>;
+<a name='line31'></a><span id=t_kwd>input</span> <span id=t_idt>select</span>;
+<a name='line32'></a><span id=t_kwd>wire</span> <span id=t_idt>select</span>;
+<a name='line33'></a><span id=t_kwd>input</span> <span id=t_idt>clk</span>;
+<a name='line34'></a><span id=t_kwd>wire</span> <span id=t_idt>clk</span>; 
+<a name='line35'></a><span id=t_kwd>input</span> <span id=t_idt>reset</span>;
+<a name='line36'></a><span id=t_kwd>wire</span> <span id=t_idt>reset</span>;
+<a name='line37'></a><span id=t_kwd>output</span> <span id=t_idt>valid</span>;
+<a name='line38'></a><span id=t_kwd>wire</span> <span id=t_idt>valid</span>;
+<a name='line39'></a><span id=t_kwd>output</span> <span id=t_idt>rw</span>;
+<a name='line40'></a><span id=t_kwd>wire</span> <span id=t_idt>rw</span>;    
+<a name='line41'></a>
+<a name='line42'></a>
+<a name='line43'></a><span id=t_kwd>wire</span> <span id=t_idt>rerw</span>;
+<a name='line44'></a><span id=t_kwd>wire</span> <span id=t_idt>revalid</span>;
+<a name='line45'></a>
+<a name='line46'></a><span id=t_kwd>output</span> <span id=t_idt>dwrite</span>;
+<a name='line47'></a><span id=t_kwd>wire</span> <span id=t_idt>write</span>;
+<a name='line48'></a><span id=t_kwd>wire</span> <span id=t_idt>nwrite</span>;
+<a name='line49'></a><span id=t_kwd>wire</span> <span id=t_idt>dvalid</span>;
+<a name='line50'></a><span id=t_kwd>wire</span> <span id=t_idt>drw</span>;
+<a name='line51'></a><span id=t_kwd>wire</span> <span id=t_idt>dwrite</span>;
+<a name='line52'></a>
+<a name='line53'></a> 
+<a name='line54'></a>
+<a name='line55'></a>
+<a name='line56'></a>
+<a name='line57'></a>
+<a name='line58'></a>
+<a name='line59'></a><span id=t_kwd>nand</span> (<span id=t_idt>nwrite</span>, <span id=t_idt>rw</span>, <span id=t_idt>valid</span>);   
+<a name='line60'></a>
+<a name='line61'></a><span id=t_idt>\D-latch\ u1</span> (<span id=t_idt>nwrite</span> ,<span id=t_idt>clk</span> ,<span id=t_idt>dnwrite</span>); 
+<a name='line62'></a><span id=t_kwd>not</span>(<span id=t_idt>dwrite</span>, <span id=t_idt>dnwrite</span>);
+<a name='line63'></a>
+<a name='line64'></a>
+<a name='line65'></a>
+<a name='line66'></a><span id=t_kwd>or</span> (<span id=t_idt>rerw</span>, <span id=t_idt>op</span>, <span id=t_idt>dwrite</span>);
+<a name='line67'></a><span id=t_kwd>nand</span> (<span id=t_idt>revalid</span>, <span id=t_idt>select</span>, <span id=t_idt>dnwrite</span>);    
+<a name='line68'></a>
+<a name='line69'></a>
+<a name='line70'></a><span id=t_kwd>or</span> (<span id=t_idt>rw</span>, <span id=t_idt>reset</span>, <span id=t_idt>rerw</span>);
+<a name='line71'></a><span id=t_kwd>nor</span> (<span id=t_idt>valid</span>, <span id=t_idt>reset</span>, <span id=t_idt>revalid</span>);
+<a name='line72'></a>
+<a name='line73'></a>
+<a name='line74'></a><span id=t_com>//}} End of automatically maintained section</span>
+<a name='line75'></a>
+<a name='line76'></a><span id=t_com>// Double D-latch solution //   </span>
+<a name='line77'></a>
+<a name='line78'></a><span id=t_com>/*                       </span>
+<a name='line79'></a>
+<a name='line80'></a>
+<a name='line81'></a><span id=t_com></span><span id=t_com></span><span id=t_com>\D-latch\ u1 (rw ,clk ,drw);  </span>
+<a name='line82'></a><span id=t_com>\D-latch\ u2 (valid ,clk ,dvalid);    </span>
+<a name='line83'></a>
+<a name='line84'></a><span id=t_com></span><span id=t_com>//behind dlatch</span>
+<a name='line85'></a><span id=t_com>nand (nwrite, drw, dvalid);</span>
+<a name='line86'></a><span id=t_com>not (write, nwrite);</span>
+<a name='line87'></a>
+<a name='line88'></a><span id=t_com></span><span id=t_com>//logic with state</span>
+<a name='line89'></a><span id=t_com>nor (rerw, op, write);</span>
+<a name='line90'></a><span id=t_com>nand (revalid, sel, nwrite);    </span>
+<a name='line91'></a>
+<a name='line92'></a><span id=t_com></span><span id=t_com>//logic with reset</span>
+<a name='line93'></a><span id=t_com>nor (rw, reset, rerw);</span>
+<a name='line94'></a><span id=t_com>nor (valid, reset, revalid);</span>
+<a name='line95'></a>
+<a name='line96'></a><span id=t_com></span><span id=t_com>*/</span>
+<a name='line97'></a><span id=t_com>//}} End of automatically maintained section</span>
+<a name='line98'></a>
+<a name='line99'></a><span id=t_com>// Enter your statements here //</span>
+<a name='line100'></a>
+<a name='line101'></a><span id=t_kwd>endmodule</span>
+<a name='line102'></a>
+</pre>
+<br/>Active-HDL Student Edition<br/>
+</body>
+</html>

@@ -1,0 +1,114 @@
+timestamp=1731856627537
+
+[~A]
+LastVerilogToplevel=testbench
+ModifyID=163
+Version=74
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/8-bit work memory cell.v=0*240134*240748
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/8x8 bitcell.v=0*313597*314520
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/D-latch.v=0*226572*227075
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/Dekoder.v=0*170475*171170
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/FSM.v=0*172264*172907
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/Output.v=0*286351*287381
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/Output.v_8x8 bitcell.v=0*323328*324949
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/Output.v_testbench.v=0*468312*470603
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/enbits minnecelle.v=0*418*995
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/enbits_minnecelle.v=0*181472*182081
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/enbits_minnecelle.v_testbench.v_8-bit work memory cell.v_Dekoder.v_FSM.v_D-latch.v_8x8 bitcell.v_or4.v=0*276961*280566
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/enbits_minnecelle.v_testbench.v_8-bit work memory cell.v_Dekoder.v_FSM.v_D-latch.v_8x8 bitcell.v_or4.v_Output.v=0*481428*485634
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/or4.v=0*194362*194829
+c:/Aldec/My_designs/Ic_prosjekt/enbits minnecelle/src/testbench.v=0*458654*459351
+
+[~MFT]
+0=14|0enbits_minnecelle.mgf|485634|298733
+1=20|1enbits_minnecelle.mgf|1304330|1275338
+3=40|3enbits_minnecelle.mgf|616244|596938
+
+[$root]
+A/$root=22|||1*1280532
+BinW64/$root=3*598023
+SLP=3*598138
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c73a565f2ade592f8ac1c68f484c92165fd04a1154f4ff8b837bbe83c7bf75f2
+
+[Dekoder]
+A/Dekoder=22|../src/Dekoder.v|27|1*1292173
+BinW64/Dekoder=3*613872
+R=../src/Dekoder.v|27
+SLP=3*613989
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|38628c064389b406c97c2cb0d7e9a1b526527262ddaa47cb266f3a3c4d9b973a1f74e9ea5b0c42d75661098189b94b75
+
+[FSM]
+A/FSM=22|../src/FSM.v|27|1*1295985
+BinW64/FSM=3*614233
+R=../src/FSM.v|27
+SLP=3*614346
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|906700607a7a928e22a805630cb516011c5f0a065f5adff7184a5c15d1ca550b
+
+[Output]
+A/Output=22|../src/Output.v|27|1*735254
+BinW64/Output=3*364154
+R=../src/Output.v|27
+SLP=3*364270
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|6d22aaec749105f25e0103bf1b44fe52446977d9cef38bf753f6f37fa4a1a84a
+
+[Outputmod]
+A/Outputmod=22|../src/Output.v|27|1*1299124
+BinW64/Outputmod=3*615037
+R=../src/Output.v|27
+SLP=3*615156
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c7e418c2247995c6a00fa65ab5b926c099caffd51f45de267aaf10ee4a445254a8eee35f086175d8fdd90a5cb104061a
+
+[\8-bit_work_memory_cell\\ \]
+A/\8-bit_work_memory_cell\\ \=22|../src/8-bit work memory cell.v|27|1*1290206
+BinW64/\8-bit_work_memory_cell\\ \=3*613345
+R=../src/8-bit work memory cell.v|27
+SLP=3*613482
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|b992839bc11e9af2614c8a179b3300b948b7893ea9ab5437f66cee3b3e9c65536a650b29d65d73560156e1b477d7ac1705b6ccb7a24000c280ea0da78cf47249
+
+[\8x8_bitcell\\ \]
+A/\8x8_bitcell\\ \=22|../src/8x8 bitcell.v|27|1*1285845
+BinW64/\8x8_bitcell\\ \=3*612714
+R=../src/8x8 bitcell.v|27
+SLP=3*612840
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|48aaaea20ef4dfe22a1519ef2b410b6dc360aa7753b173a67e754e3a1601fb888bcebe6c954d2e3030ae6c5fa792b594
+
+[\D-latch\\ \]
+A/\D-latch\\ \=22|../src/D-latch.v|27|1*1298188
+BinW64/\D-latch\\ \=3*614457
+R=../src/D-latch.v|27
+SLP=3*614828
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|bc5bd1937a356631d2d36eff494b3cc96df6fe7b4844a1db15df28e0860521571617e584a0fdc297e1cbeffc24c4ccf7
+
+[\enbits_minnecelle\\ \]
+A/\enbits_minnecelle\\ \=22|../src/enbits_minnecelle.v|27|1*1280922
+BinW64/\enbits_minnecelle\\ \=3*598206
+R=../src/enbits_minnecelle.v|27
+SLP=3*598338
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|c2e33307d1d4903566c8bad5a2deaba80ad14df07adda4c889322edce7709ef701d9649ef13be9e103decae7a9f47a58
+
+[or4]
+A/or4=22|../src/or4.v|29|1*1304330
+BinW64/or4=3*616131
+R=../src/or4.v|29
+SLP=3*616244
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|7db5bce5c6941de8de8245cd859633f3bb6d25160bed73719bac1367c04e0612
+
+[testbench]
+A/testbench=22|../src/testbench.v|27|1*1283381
+BinW64/testbench=3*598480
+R=../src/testbench.v|27
+SLP=3*603451
+Version=15.0.261.9132 (Windows64)|0000000b789cd3f53752d02d2e33ca3634070010af02ea|9c08cd30fe0f9550ac0d051aa32c9ba5030c5f4de3ffa3c97f58c5528f1d79130844bb5877fba954102159908072d86e
+
+[~U]
+$root=12|0*478751|
+Dekoder=12|0*480286|
+FSM=12|0*480496|
+Output=12|0*317239|
+Outputmod=12|0*480947|
+\8-bit_work_memory_cell\\ \=12|0*479991|
+\8x8_bitcell\\ \=12|0*479615|
+\D-latch\\ \=12|0*480736|
+\enbits_minnecelle\\ \=12|0*479125|
+or4=12|0*481229|
+testbench=12|0*479361||0x10
